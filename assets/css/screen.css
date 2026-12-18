@@ -953,7 +953,7 @@ mark.placeholder {
 
 		.route__reveal,
 		.route__cap {
-			animation-range: cover 0% cover calc(66.7vh + 5.1vw);
+			animation-range: cover 0% cover 50%;
 			animation-timeline: --route;
 		}
 
