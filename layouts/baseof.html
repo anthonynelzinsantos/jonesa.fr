@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Lang }}">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>{{ block "title" . }}{{ if .IsHome }}{{ site.Title }} — {{ site.Params.description }}{{ else }}{{ .Title }} — {{ site.Title }}{{ end }}{{ end }}</title>
+
+		{{ $css := slice (resources.Get "css/reset.css") (resources.Get "css/screen.css") }}
+		{{ with $css | resources.Concat "css/site.css" | minify | fingerprint }}
+			<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+		{{ end }}
+		<link rel="preload" href="/fonts/sarina-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+		<link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+		<link rel="shortcut icon" href="/favicon.ico">
+		<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+		<meta name="apple-mobile-web-app-title" content="{{ site.Title }}">
+		<link rel="manifest" href="/site.webmanifest">
+		<meta name="theme-color" content="{{ site.Params.themeColor }}">
+
+		{{ partial "opengraph.html" . }}
+		{{ partial "schema.html" . }}
+		<meta name="twitter:card" content="summary_large_image">
+		{{ partial "head-extra.html" . }}
+	</head>
+
+	<body>
+		<a class="skip-link" href="#main">{{ i18n "skip" }}</a>
+
+		{{ partial "header.html" . }}
+
+		<main id="main" class="site-main">
+			{{ block "main" . }}{{ end }}
+		</main>
+
+		{{ partial "footer.html" . }}
+
+		{{ partial "foot-extra.html" . }}
+	</body>
+</html>
