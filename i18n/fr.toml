@@ -22,7 +22,7 @@ support = "Assistance"
 privacyPolicy = "Politique de confidentialité"
 screenshotsFor = "Afficher les captures pour"
 screenshots = "Captures d’écran"
-getTheApp = "Obtenir l’app"
+download = "Télécharger"
 
 platform_iphone = "iPhone"
 platform_ipad = "iPad"

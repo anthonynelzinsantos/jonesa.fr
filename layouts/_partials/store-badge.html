@@ -1,6 +1,0 @@
-{{ $widths := dict "app-store-fr-fr" 127 "app-store-en-us" 120 "mac-app-store-fr-fr" 156 "mac-app-store-en-us" 156 }}
-{{ $key := printf "%s-%s" .type .lang }}
-<picture>
-	<source media="(prefers-color-scheme: dark)" srcset="/img/badges/{{ .type }}-white-{{ .lang }}.svg">
-	<img class="store-badge" src="/img/badges/{{ .type }}-black-{{ .lang }}.svg" alt="{{ .label }}" width="{{ index $widths $key }}" height="40">
-</picture>

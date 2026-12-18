@@ -1,0 +1,14 @@
+{{ with .Params.stores }}
+	{{ $solo := eq (len .) 1 }}
+	<div class="wrap download">
+		{{ range . }}
+			{{ $label := i18n (printf "store_%s" .type) }}
+			{{ $text := cond (and $solo (in (slice "app-store" "mac-app-store") .type)) (i18n "download") $label }}
+			{{ with .url }}
+				<a class="button" href="{{ . }}" aria-label="{{ $label }}">{{ $text }}</a>
+			{{ else }}
+				<mark class="placeholder">[{{ i18n "placeholder" }} {{ .type }} URL]</mark>
+			{{ end }}
+		{{ end }}
+	</div>
+{{ end }}

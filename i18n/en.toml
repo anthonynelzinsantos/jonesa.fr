@@ -22,7 +22,7 @@ support = "Support"
 privacyPolicy = "Privacy policy"
 screenshotsFor = "Show screenshots for"
 screenshots = "Screenshots"
-getTheApp = "Get the app"
+download = "Download"
 
 platform_iphone = "iPhone"
 platform_ipad = "iPad"

@@ -114,6 +114,10 @@ html {
 	color-scheme: light dark;
 	scroll-padding-top: var(--space-l);
 	scrollbar-gutter: stable;
+
+	&:has(.download) {
+		scroll-padding-bottom: 5rem;
+	}
 }
 
 body {
@@ -591,23 +595,14 @@ mark.placeholder {
 }
 
 .app-head {
-	--icon-size: clamp(8rem, 5rem + 12vw, 13rem);
+	--icon-size: 100%;
 
 	align-items: center;
 	column-gap: var(--space-l);
 	display: grid;
-	grid-template-areas:
-		"icon"
-		"store"
-		"text";
 	grid-template-columns: minmax(0, 1fr);
-	justify-items: start;
 	padding-block: var(--space-xl) var(--space-l);
 	row-gap: var(--space-s);
-
-	> picture {
-		grid-area: icon;
-	}
 
 	h1 {
 		color: var(--color-primary);
@@ -618,19 +613,16 @@ mark.placeholder {
 }
 
 .app-head__text {
-	grid-area: text;
-
-	> * + * {
-		margin-top: var(--space-xs);
-	}
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-xs);
 }
 
 @media (min-width: 40rem) {
 
 	.app-head {
-		grid-template-areas:
-			"icon text"
-			"store text";
+		--icon-size: clamp(8rem, 5rem + 12vw, 13rem);
+
 		grid-template-columns: auto minmax(0, 1fr);
 	}
 
@@ -641,50 +633,29 @@ mark.placeholder {
 	font-size: var(--size-xl);
 }
 
-.app-head__meta {
-	align-items: center;
+.app-head__soon {
+	font-weight: 600;
+}
+
+.download {
+	bottom: var(--space-s);
 	display: flex;
 	flex-wrap: wrap;
 	gap: var(--space-xs);
-}
+	justify-content: flex-end;
+	margin-top: var(--space-xl);
+	pointer-events: none;
+	position: sticky;
+	z-index: 5;
 
-.app-head__soon {
-	font-weight: 600;
-	grid-area: store;
-	text-align: center;
-	width: var(--icon-size);
-}
-
-.store-links {
-	align-items: center;
-	display: flex;
-	flex-wrap: wrap;
-	gap: var(--space-s);
-	grid-area: store;
-	justify-content: center;
-	list-style: none;
-	margin: 0;
-	padding: 0;
-	width: var(--icon-size);
-
-	li {
-		align-items: center;
-		display: flex;
-		flex-direction: column;
-		min-width: max-content;
-		text-align: center;
+	.button {
+		box-shadow: var(--shadow-raised);
+		pointer-events: auto;
 	}
-}
 
-.store-link {
-	border-radius: var(--radius-s);
-	display: block;
-	line-height: 0;
-}
-
-.store-badge {
-	height: 2.75rem;
-	width: auto;
+	mark {
+		pointer-events: auto;
+	}
 }
 
 @supports selector(:has(a)) {

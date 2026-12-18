@@ -18,24 +18,26 @@
 	<article class="app">
 		<header class="wrap app-head">
 			{{ with $icon }}
-				{{ partial "picture.html" (dict "img" . "alt" "" "widths" (slice 208 416 624) "sizes" "clamp(8rem, 5rem + 12vw, 13rem)" "fallback" "png" "class" "app-icon" "loading" "eager") }}
+				{{ partial "picture.html" (dict "img" . "alt" "" "widths" (slice 208 416 624 1024) "sizes" "(min-width: 40rem) clamp(8rem, 5rem + 12vw, 13rem), calc(100vw - 3rem)" "fallback" "png" "class" "app-icon" "loading" "eager") }}
 			{{ end }}
 			<div class="app-head__text">
 				<h1>{{ .Title }}</h1>
 				<p class="app-head__tagline">{{ .Params.tagline }}</p>
-				<div class="app-head__meta">
-					{{ if $switch }}
-						{{ partial "platform-switch.html" (dict "groups" $groups "platforms" .Params.platforms) }}
-					{{ else }}
-						{{ partial "platforms.html" . }}
-					{{ end }}
-				</div>
+				{{ if not .Params.stores }}
+					<p class="app-head__soon">{{ i18n "comingSoon" }}</p>
+				{{ end }}
 			</div>
-			{{ partial "store-links.html" . }}
-			{{ if not .Params.stores }}
-				<p class="app-head__soon">{{ i18n "comingSoon" }}</p>
-			{{ end }}
 		</header>
+
+		{{ if .Params.platforms }}
+			<div class="wrap">
+				{{ if $switch }}
+					{{ partial "platform-switch.html" (dict "groups" $groups "platforms" .Params.platforms) }}
+				{{ else }}
+					{{ partial "platforms.html" . }}
+				{{ end }}
+			</div>
+		{{ end }}
 
 		{{ if $groups }}
 			<section aria-labelledby="screenshots-title">
@@ -90,5 +92,7 @@
 				</ul>
 			</aside>
 		</div>
+
+		{{ partial "download.html" . }}
 	</article>
 {{ end }}
