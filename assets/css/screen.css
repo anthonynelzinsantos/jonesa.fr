@@ -19,6 +19,7 @@
 	--color-on-accent: lch(100% 0 0);
 	--color-primary:   lch(33% 70 var(--hue));
 	--color-rule:      lch(87% 7 var(--hue));
+	--color-selection: lch(86% 28 var(--hue));
 	--color-surface:   lch(99% 2 var(--hue));
 	--color-tint:      lch(92% 12 var(--hue));
 	--color-txt:       lch(11% 18 var(--hue));
@@ -70,6 +71,7 @@
 		--color-on-accent: lch(8% 8 var(--hue));
 		--color-primary:   lch(72% 55 var(--hue));
 		--color-rule:      lch(25% 10 var(--hue));
+		--color-selection: lch(24% 34 var(--hue));
 		--color-surface:   lch(13% 10 var(--hue));
 		--color-tint:      lch(20% 22 var(--hue));
 		--color-txt:       lch(93% 4 var(--hue));
@@ -98,8 +100,12 @@ body {
 }
 
 ::selection {
-	background: var(--color-primary);
-	color: var(--color-bg);
+	background: var(--color-selection);
+	color: inherit;
+}
+
+:is(.app-head h1, .hero__title, .page-head h1, .prose h2, .section-title) {
+	line-height: 1;
 }
 
 a {
