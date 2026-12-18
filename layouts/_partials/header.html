@@ -1,0 +1,16 @@
+<header class="site-header">
+	<div class="wrap site-header__inner">
+		<a class="site-header__logo" href="{{ "/" | relLangURL }}" aria-label="{{ i18n "homeLabel" }}">
+			<svg class="logo" viewBox="428 1275 2073 537" aria-hidden="true" focusable="false"><use href="/img/wordmark.svg#wordmark"/></svg>
+		</a>
+		<nav class="site-nav" aria-label="{{ i18n "menuLabel" }}">
+			<ul>
+				{{ $url := .RelPermalink }}
+				{{ range site.Menus.main }}
+					<li><a href="{{ .URL }}"{{ if eq $url .URL }} aria-current="page"{{ else if hasPrefix $url .URL }} aria-current="true"{{ end }}>{{ .Name }}</a></li>
+				{{ end }}
+			</ul>
+		</nav>
+		{{ partial "lang-switch.html" . }}
+	</div>
+</header>

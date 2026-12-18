@@ -63,8 +63,4 @@
 		text-wrap: pretty;
 	}
 
-	:target {
-		scroll-margin-top: var(--space-l);
-	}
-
 }

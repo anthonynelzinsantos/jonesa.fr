@@ -1,0 +1,12 @@
+{{ $page := . }}
+{{ $current := site.Language.Lang }}
+<nav class="lang-switch" aria-label="{{ i18n "languageLabel" }}">
+	{{ range hugo.Sites }}
+		{{ $lang := .Language.Lang }}
+		{{ if ne $lang $current }}
+			{{ $target := .Home.RelPermalink }}
+			{{ range $page.Translations }}{{ if eq .Language.Lang $lang }}{{ $target = .RelPermalink }}{{ end }}{{ end }}
+			<a href="{{ $target }}" hreflang="{{ $lang }}" lang="{{ $lang }}">{{ .Language.Label }}</a>
+		{{ end }}
+	{{ end }}
+</nav>

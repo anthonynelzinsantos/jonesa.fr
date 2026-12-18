@@ -1,0 +1,12 @@
+<footer class="site-footer">
+	<div class="wrap site-footer__inner">
+		<nav aria-label="{{ i18n "legalLabel" }}">
+			<ul>
+				{{ range site.Menus.footer }}
+					<li><a href="{{ .URL }}"{{ if eq $.RelPermalink .URL }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+				{{ end }}
+			</ul>
+		</nav>
+		<p>{{ printf (i18n "copyright") now.Year }}</p>
+	</div>
+</footer>
