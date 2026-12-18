@@ -54,7 +54,7 @@
 
 	--font-display: "Sarina", ui-rounded, system-ui, sans-serif;
 	--font-mono:    ui-monospace, "SF Mono", monospace;
-	--font-sans:    system-ui, -apple-system, sans-serif;
+	--font-sans:    "Barlow", system-ui, -apple-system, sans-serif;
 
 	--size-xs:   clamp(0.6944rem, 0.6856rem + 0.0444vw, 0.72rem);
 	--size-s:    clamp(0.8333rem, 0.8101rem + 0.1159vw, 0.9rem);
