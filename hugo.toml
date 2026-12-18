@@ -35,7 +35,7 @@ timeZone = "Europe/Paris"
       description = "De petites apps pour de grandes aventures"
 
     [languages.fr.permalinks.page]
-      privacy = "/confidentialite/:slug/"
+      privacy = "/confidentialite/:slugorfilename/"
 
     [languages.fr.permalinks.section]
       privacy = "/confidentialite/"
