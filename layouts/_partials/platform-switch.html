@@ -1,0 +1,17 @@
+{{ $withShots := slice }}
+{{ range .groups }}{{ $withShots = $withShots | append .platform }}{{ end }}
+{{ $first := index $withShots 0 }}
+<fieldset class="platform-switch">
+	<legend class="visually-hidden">{{ i18n "screenshotsFor" }}</legend>
+	{{ range .platforms }}
+		{{ $name := i18n (printf "platform_%s" .) }}
+		{{ if in $withShots . }}
+			<label class="platform-switch__option">
+				<input class="visually-hidden" type="radio" name="platform" value="{{ . }}"{{ if eq . $first }} checked{{ end }}>
+				<span>{{ $name }}</span>
+			</label>
+		{{ else }}
+			<span class="platform-switch__static">{{ $name }}</span>
+		{{ end }}
+	{{ end }}
+</fieldset>

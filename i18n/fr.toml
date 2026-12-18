@@ -20,6 +20,7 @@ languages = "Langues"
 status = "Statut"
 support = "Assistance"
 privacyPolicy = "Politique de confidentialité"
+screenshotsFor = "Afficher les captures pour"
 screenshots = "Captures d’écran"
 getTheApp = "Obtenir l’app"
 

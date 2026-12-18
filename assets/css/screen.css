@@ -419,6 +419,45 @@ mark.placeholder {
 	}
 }
 
+.platform-switch {
+	align-items: center;
+	border: 0;
+	color: var(--color-muted);
+	display: flex;
+	flex-wrap: wrap;
+	font-size: var(--size-s);
+	gap: var(--space-2xs);
+	margin: 0;
+	min-width: 0;
+	padding: 0;
+}
+
+.platform-switch__option,
+.platform-switch__static {
+	border: 1px solid var(--color-rule);
+	border-radius: 999px;
+	padding: var(--space-3xs) var(--space-s);
+}
+
+.platform-switch__option {
+	cursor: pointer;
+
+	&:hover {
+		background: var(--color-tint);
+	}
+
+	&:has(:checked) {
+		background: var(--color-primary);
+		border-color: var(--color-primary);
+		color: var(--color-bg);
+	}
+
+	&:has(:focus-visible) {
+		outline: 3px solid var(--color-accent);
+		outline-offset: 3px;
+	}
+}
+
 .status {
 	align-items: center;
 	background: var(--color-tint);
@@ -624,6 +663,23 @@ mark.placeholder {
 	width: auto;
 }
 
+@supports selector(:has(a)) {
+
+	.app:has(.platform-switch) .screenshots {
+		display: none;
+	}
+
+	.app:has([name="platform"][value="iphone"]:checked) [data-platform="iphone"],
+	.app:has([name="platform"][value="ipad"]:checked) [data-platform="ipad"],
+	.app:has([name="platform"][value="mac"]:checked) [data-platform="mac"],
+	.app:has([name="platform"][value="apple-watch"]:checked) [data-platform="apple-watch"],
+	.app:has([name="platform"][value="apple-tv"]:checked) [data-platform="apple-tv"],
+	.app:has([name="platform"][value="apple-vision"]:checked) [data-platform="apple-vision"] {
+		display: block;
+	}
+
+}
+
 @property --fade-end {
 	inherits: false;
 	initial-value: 0px;
@@ -639,6 +695,16 @@ mark.placeholder {
 	padding: var(--space-s) var(--edge) var(--space-m);
 	scroll-padding-inline: var(--edge);
 	scroll-snap-type: x proximity;
+
+	&[data-platform="ipad"] {
+		--shot-curve: 0.045;
+		--shot-width: clamp(14rem, 60vw, 23rem);
+	}
+
+	&[data-platform="apple-watch"] {
+		--shot-curve: 0.2;
+		--shot-width: clamp(8rem, 32vw, 11rem);
+	}
 
 	ul {
 		display: flex;
@@ -657,7 +723,7 @@ mark.placeholder {
 
 	img {
 		border: 1px solid var(--color-rule);
-		border-radius: calc(var(--shot-width) * 0.14);
+		border-radius: calc(var(--shot-width) * var(--shot-curve, 0.14));
 		box-shadow: var(--shadow-card);
 		height: auto;
 		width: 100%;
