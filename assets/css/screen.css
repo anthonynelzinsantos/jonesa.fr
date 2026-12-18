@@ -624,10 +624,17 @@ mark.placeholder {
 	width: auto;
 }
 
+@property --fade-end {
+	inherits: false;
+	initial-value: 0px;
+	syntax: "<length>";
+}
+
 .screenshots {
 	--edge: max(var(--gutter), calc((100% - var(--max-width)) / 2 + var(--gutter)));
 	--shot-width: clamp(11rem, 42vw, 15rem);
 
+	mask-image: linear-gradient(to right, black calc(100% - var(--fade-end)), transparent);
 	overflow-x: auto;
 	padding: var(--space-s) var(--edge) var(--space-m);
 	scroll-padding-inline: var(--edge);
@@ -661,6 +668,32 @@ mark.placeholder {
 		font-size: var(--size-s);
 		margin-top: var(--space-2xs);
 	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+
+	@supports (animation-timeline: scroll()) {
+
+		.screenshots {
+			animation: screenshots-fade linear both;
+			animation-range: calc(100% - 5rem) 100%;
+			animation-timeline: scroll(self inline);
+		}
+
+		@keyframes screenshots-fade {
+
+			from {
+				--fade-end: 5rem;
+			}
+
+			to {
+				--fade-end: 0px;
+			}
+
+		}
+
+	}
+
 }
 
 .app-body {
