@@ -1,0 +1,13 @@
+{{ define "title" }}{{ i18n "notFoundTitle" }} — {{ site.Title }}{{ end }}
+
+{{ define "main" }}
+	<div class="wrap page">
+		<header class="page-head">
+			<h1>{{ i18n "notFoundTitle" }}</h1>
+		</header>
+		<div class="prose">
+			<p>{{ i18n "notFoundText" }}</p>
+			<p><a href="{{ "/" | relLangURL }}">{{ i18n "backHome" }}</a></p>
+		</div>
+	</div>
+{{ end }}
