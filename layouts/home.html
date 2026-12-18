@@ -1,10 +1,26 @@
 {{ define "main" }}
-	<div class="wrap page">
-		<header class="page-head">
-			<h1>{{ .Title }}</h1>
-		</header>
-		<div class="prose">
-			{{ .Content }}
+	{{ $apps := site.GetPage "/apps" }}
+	<section class="hero">
+		<div class="wrap hero__inner">
+			<h1 class="hero__title">{{ site.Params.description }}</h1>
+			<div class="hero__lead">
+				{{ .Content }}
+			</div>
+			{{ with $apps }}
+				<p><a class="button" href="{{ .RelPermalink }}">{{ i18n "seeApps" }}</a></p>
+			{{ end }}
 		</div>
-	</div>
+		{{ partial "route.html" . }}
+	</section>
+
+	{{ with $apps }}
+		<section class="wrap home-apps" aria-labelledby="apps-title">
+			<h2 id="apps-title" class="section-title">{{ i18n "apps" }}</h2>
+			<ul class="app-grid">
+				{{ range .Pages.ByWeight }}
+					<li>{{ partial "app-card.html" (dict "page" . "level" 3) }}</li>
+				{{ end }}
+			</ul>
+		</section>
+	{{ end }}
 {{ end }}
