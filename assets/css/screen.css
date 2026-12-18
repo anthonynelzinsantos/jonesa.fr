@@ -690,7 +690,7 @@ mark.placeholder {
 /* ============================================================== Home */
 
 .hero {
-	overflow: hidden;
+	overflow: clip;
 	padding-top: var(--space-2xl);
 }
 
@@ -727,8 +727,17 @@ mark.placeholder {
 	stroke-width: 6;
 }
 
+.route__reveal {
+	fill: none;
+	stroke: lch(100% 0 0);
+	stroke-dasharray: 1;
+	stroke-width: 30;
+}
+
 .route__cap {
 	fill: var(--color-accent);
+	offset-distance: 100%;
+	offset-path: path("M0 180C140 180 200 70 360 80S560 190 720 150S960 40 1150 62");
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -741,6 +750,52 @@ mark.placeholder {
 
 		to {
 			stroke-dashoffset: -15;
+		}
+
+	}
+
+	@supports (animation-timeline: view()) {
+
+		.route {
+			view-timeline: --route block;
+		}
+
+		.route__reveal {
+			animation: route-draw linear both;
+		}
+
+		.route__cap {
+			animation: route-travel linear both;
+		}
+
+		.route__reveal,
+		.route__cap {
+			animation-range: cover 0% cover calc(66.7vh + 5.1vw);
+			animation-timeline: --route;
+		}
+
+		@keyframes route-draw {
+
+			from {
+				stroke-dashoffset: 1;
+			}
+
+			to {
+				stroke-dashoffset: 0;
+			}
+
+		}
+
+		@keyframes route-travel {
+
+			from {
+				offset-distance: 0%;
+			}
+
+			to {
+				offset-distance: 100%;
+			}
+
 		}
 
 	}
