@@ -1,17 +1,25 @@
 {{ define "main" }}
+	{{ $items := slice }}
+	{{ range .Pages.ByWeight }}
+		{{ $items = $items | append (dict "href" (printf "#%s" .File.ContentBaseName) "title" (.Params.name | default .Title)) }}
+	{{ end }}
+	{{ $items = $items | append (partial "heading-items.html" .) }}
 	<div class="wrap page">
 		<header class="page-head">
 			<h1>{{ .Title }}</h1>
 		</header>
-		<div class="prose">
-			{{ with .Params.lead }}<p class="lead">{{ . | markdownify }}</p>{{ end }}
-			{{ range .Pages.ByWeight }}
-				{{ $id := .File.ContentBaseName }}
-				<h2 id="{{ $id }}">{{ .Params.name | default .Title }}</h2>
-				{{ partial "policy-date.html" . }}
-				{{ partial "demote-headings.html" (dict "html" .Content "prefix" $id) }}
-			{{ end }}
-			{{ .Content }}
+		<div class="page-body">
+			{{ partial "contents.html" $items }}
+			<div class="prose">
+				{{ with .Params.lead }}<p class="lead">{{ . | markdownify }}</p>{{ end }}
+				{{ range .Pages.ByWeight }}
+					{{ $id := .File.ContentBaseName }}
+					<h2 id="{{ $id }}">{{ .Params.name | default .Title }}</h2>
+					{{ partial "policy-date.html" . }}
+					{{ partial "demote-headings.html" (dict "html" .Content "prefix" $id) }}
+				{{ end }}
+				{{ .Content }}
+			</div>
 		</div>
 	</div>
 {{ end }}

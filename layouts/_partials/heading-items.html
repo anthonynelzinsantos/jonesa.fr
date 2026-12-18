@@ -1,0 +1,8 @@
+{{ $items := slice }}
+{{ range .Fragments.Headings }}
+	{{ $group := cond (ne .ID "") (slice .) .Headings }}
+	{{ range $group }}
+		{{ $items = $items | append (dict "href" (printf "#%s" .ID) "title" (.Title | safeHTML)) }}
+	{{ end }}
+{{ end }}
+{{ return $items }}

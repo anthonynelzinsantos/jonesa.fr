@@ -1,0 +1,10 @@
+{{ if gt (len .) 1 }}
+	<nav class="contents" aria-labelledby="contents-title">
+		<h2 id="contents-title">{{ i18n "onThisPage" }}</h2>
+		<ul>
+			{{ range . }}
+				<li><a href="{{ .href }}">{{ .title }}</a></li>
+			{{ end }}
+		</ul>
+	</nav>
+{{ end }}

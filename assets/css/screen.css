@@ -770,22 +770,38 @@ mark.placeholder {
 
 }
 
-.app-body {
+.app-body,
+.page-body {
 	align-items: start;
 	display: grid;
 	gap: var(--space-xl);
+}
+
+.app-body {
 	padding-block: var(--space-l) var(--space-xl);
 }
 
 @media (min-width: 1024px) {
 
-	.app-body {
+	.app-body,
+	.page-body {
 		grid-template-columns: minmax(0, 1fr) 20rem;
+	}
+
+	.page-body > .contents {
+		grid-column: 2;
+		grid-row: 1;
+	}
+
+	.page-body > .prose {
+		grid-column: 1;
+		grid-row: 1;
 	}
 
 }
 
-.app-facts {
+.app-facts,
+.contents {
 	background: var(--color-surface);
 	border: 1px solid var(--color-rule);
 	border-radius: var(--radius-m);
@@ -818,6 +834,14 @@ mark.placeholder {
 	gap: var(--space-2xs);
 	list-style: none;
 	margin: var(--space-m) 0 0;
+	padding: 0;
+}
+
+.contents ul {
+	display: grid;
+	gap: var(--space-2xs);
+	list-style: none;
+	margin: 0;
 	padding: 0;
 }
 
