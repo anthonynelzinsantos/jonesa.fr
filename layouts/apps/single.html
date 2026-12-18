@@ -24,7 +24,6 @@
 				<h1>{{ .Title }}</h1>
 				<p class="app-head__tagline">{{ .Params.tagline }}</p>
 				<div class="app-head__meta">
-					{{ partial "status.html" . }}
 					{{ if $switch }}
 						{{ partial "platform-switch.html" (dict "groups" $groups "platforms" .Params.platforms) }}
 					{{ else }}
@@ -33,7 +32,7 @@
 				</div>
 			</div>
 			{{ partial "store-links.html" . }}
-			{{ if and (not .Params.stores) (eq .Params.status "in-development") }}
+			{{ if not .Params.stores }}
 				<p class="app-head__soon">{{ i18n "comingSoon" }}</p>
 			{{ end }}
 		</header>
@@ -67,7 +66,7 @@
 			<aside class="app-facts" aria-labelledby="facts-title">
 				<h2 id="facts-title">{{ i18n "appDetails" }}</h2>
 				<dl>
-					{{ with .Params.status }}<div><dt>{{ i18n "status" }}</dt><dd>{{ i18n (printf "status_%s" .) }}</dd></div>{{ end }}
+					{{ with .Params.status }}<div><dt>{{ i18n "status" }}</dt><dd>{{ . }}</dd></div>{{ end }}
 					{{ with .Params.platforms }}
 						{{ $names := slice }}
 						{{ range . }}{{ $names = $names | append (i18n (printf "platform_%s" .)) }}{{ end }}

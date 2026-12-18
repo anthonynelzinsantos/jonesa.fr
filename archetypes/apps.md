@@ -4,7 +4,7 @@ tagline: ""
 description: ""
 translationKey: "{{ .File.ContentBaseName }}"
 kind: app
-status: in-development
+status: ""
 platforms: []
 requires: ""
 price: ""

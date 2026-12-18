@@ -495,21 +495,12 @@ mark.placeholder {
 	padding: var(--space-3xs) var(--space-xs);
 
 	&::before {
-		background: var(--color-primary);
+		background: var(--color-accent);
 		border-radius: 50%;
 		content: "";
 		height: 0.5em;
 		width: 0.5em;
 	}
-}
-
-.status--beta::before,
-.status--in-development::before {
-	background: var(--color-accent);
-}
-
-.status--retired::before {
-	background: var(--color-muted);
 }
 
 .app-group {

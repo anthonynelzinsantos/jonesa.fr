@@ -24,11 +24,6 @@ screenshotsFor = "Afficher les captures pour"
 screenshots = "Captures d’écran"
 getTheApp = "Obtenir l’app"
 
-status_released = "Disponible"
-status_beta = "En bêta"
-status_in-development = "En développement"
-status_retired = "Retirée"
-
 platform_iphone = "iPhone"
 platform_ipad = "iPad"
 platform_apple-watch = "Apple Watch"

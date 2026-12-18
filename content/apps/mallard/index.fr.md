@@ -4,7 +4,7 @@ tagline: "Vitesse, distance et cap"
 description: "Mallard affiche à quelle vitesse va votre train, quelle distance vous avez parcourue et où vous allez, sur une grande boussole claire au-dessus d’une carte qui tourne avec le train."
 translationKey: "mallard"
 kind: app
-status: in-development
+status: "En développement"
 weight: 10
 platforms: [iphone, ipad, apple-watch]
 requires: "iOS 26, iPadOS 26, watchOS 26"

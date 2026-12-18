@@ -4,7 +4,7 @@ tagline: "Speed, distance and heading"
 description: "Mallard shows how fast your train is going, how far you have travelled and where it is heading, on a big, clear compass over a map that turns with the train."
 translationKey: "mallard"
 kind: app
-status: in-development
+status: "In development"
 weight: 10
 platforms: [iphone, ipad, apple-watch]
 requires: "iOS 26, iPadOS 26, watchOS 26"

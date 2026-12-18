@@ -24,11 +24,6 @@ screenshotsFor = "Show screenshots for"
 screenshots = "Screenshots"
 getTheApp = "Get the app"
 
-status_released = "Available"
-status_beta = "In beta"
-status_in-development = "In development"
-status_retired = "Retired"
-
 platform_iphone = "iPhone"
 platform_ipad = "iPad"
 platform_apple-watch = "Apple Watch"
