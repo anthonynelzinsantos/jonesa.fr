@@ -1,0 +1,49 @@
+name: publish
+
+on:
+  push:
+    branches: main
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    concurrency:
+      group: ${{ github.workflow }}-${{ github.ref }}
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Cache resources
+        uses: actions/cache@v4
+        with:
+          path: resources/_gen
+          key: ${{ runner.os }}-hugo-${{ hashFiles('hugo.toml', 'content/**/*.png', 'content/**/*.jpg') }}
+          restore-keys: |
+            ${{ runner.os }}-hugo-
+
+      - name: Install Hugo
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: latest
+          extended: true
+
+      - name: Build site
+        run: hugo --gc --minify
+
+      - name: Refuse unfinished content
+        run: |
+          if grep -R -l -E "TO COMPLETE|À COMPLÉTER" public --include='*.html'; then
+            echo "Placeholders remain in the pages listed above." >&2
+            exit 1
+          fi
+
+      - name: Deploy site
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          protocol: ftps
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          server-dir: ${{ secrets.FTP_REMOTE_DIR }}
+          local-dir: ./public/
