@@ -866,8 +866,8 @@ mark.placeholder {
 }
 
 .hero__lead {
-	font-size: var(--size-xl);
-	max-width: 36rem;
+	font-size: var(--size-2xl);
+	font-weight: 600;
 }
 
 .route {
