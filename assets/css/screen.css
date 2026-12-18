@@ -650,6 +650,14 @@ mark.placeholder {
 	margin: 0;
 	padding: 0;
 	width: var(--icon-size);
+
+	li {
+		align-items: center;
+		display: flex;
+		flex-direction: column;
+		min-width: max-content;
+		text-align: center;
+	}
 }
 
 .store-link {
