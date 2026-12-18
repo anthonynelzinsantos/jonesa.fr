@@ -1,0 +1,36 @@
+{{ define "main" }}
+	{{ $contact := site.Params.contactEmail }}
+	<article class="wrap page">
+		<header class="page-head">
+			<h1>{{ .Title }}</h1>
+		</header>
+		<div class="prose">
+			{{ .Content }}
+		</div>
+		<ul class="support-grid">
+			{{ range (site.GetPage "/apps").Pages.ByWeight }}
+				{{ $id := .File.ContentBaseName }}
+				{{ $email := .Params.supportEmail | default $contact }}
+				{{ $href := partial "mailto.html" (dict "email" $email "subject" (printf (i18n "mailSubject") .Title) "body" (printf (i18n "mailBody") .Title)) }}
+				<li class="support-card" id="{{ $id }}">
+					{{ with .Resources.GetMatch "icon.*" }}
+						{{ partial "picture.html" (dict "img" . "alt" "" "widths" (slice 96 192) "sizes" "4.5rem" "fallback" "png" "class" "app-icon") }}
+					{{ end }}
+					<div class="app-card__body">
+						<h2 class="app-card__name">{{ .Title }}</h2>
+						<p class="app-card__tagline">{{ .Params.tagline }}</p>
+						<p class="support-card__action"><a class="button" href="{{ $href | safeURL }}">{{ i18n "supportEmail" }}</a></p>
+					</div>
+				</li>
+			{{ end }}
+			{{ $general := partial "mailto.html" (dict "email" $contact "subject" (i18n "mailSubjectGeneral") "body" (i18n "mailBodyGeneral")) }}
+			<li class="support-card" id="general">
+				<div class="app-card__body">
+					<h2 class="app-card__name">{{ i18n "supportGeneral" }}</h2>
+					<p class="app-card__tagline">{{ $contact }}</p>
+					<p class="support-card__action"><a class="button" href="{{ $general | safeURL }}">{{ i18n "supportEmail" }}</a></p>
+				</div>
+			</li>
+		</ul>
+	</article>
+{{ end }}
