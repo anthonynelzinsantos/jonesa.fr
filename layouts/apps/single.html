@@ -5,7 +5,7 @@
 	<article class="app">
 		<header class="wrap app-head">
 			{{ with $icon }}
-				{{ partial "picture.html" (dict "img" . "alt" "" "widths" (slice 144 288 432) "sizes" "clamp(6rem, 5rem + 6vw, 9rem)" "fallback" "png" "class" "app-icon" "loading" "eager") }}
+				{{ partial "picture.html" (dict "img" . "alt" "" "widths" (slice 208 416 624) "sizes" "clamp(8rem, 5rem + 12vw, 13rem)" "fallback" "png" "class" "app-icon" "loading" "eager") }}
 			{{ end }}
 			<div class="app-head__text">
 				<h1>{{ .Title }}</h1>
@@ -14,11 +14,11 @@
 					{{ partial "status.html" . }}
 					{{ partial "platforms.html" . }}
 				</div>
-				{{ partial "store-links.html" . }}
-				{{ if and (not .Params.stores) (eq .Params.status "in-development") }}
-					<p class="app-head__soon">{{ i18n "comingSoon" }}</p>
-				{{ end }}
 			</div>
+			{{ partial "store-links.html" . }}
+			{{ if and (not .Params.stores) (eq .Params.status "in-development") }}
+				<p class="app-head__soon">{{ i18n "comingSoon" }}</p>
+			{{ end }}
 		</header>
 
 		{{ with $shots }}
