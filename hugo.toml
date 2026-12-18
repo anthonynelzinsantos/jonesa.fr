@@ -1,0 +1,88 @@
+baseURL = "https://jonesa.fr/"
+title = "Joñesa"
+defaultContentLanguage = "fr"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+disableKinds = ["rss", "taxonomy", "term"]
+timeZone = "Europe/Paris"
+
+[params]
+  author = "Anthony Nelzin-Santos"
+  contactEmail = "contact@jonesa.fr"
+  themeColor = "#D51044"
+
+[imaging]
+  quality = 90
+  resampleFilter = "Lanczos"
+
+  [imaging.avif]
+    compression = "lossy"
+    encoderSpeed = 10
+    hint = "photo"
+    quality = 85
+
+[markup.goldmark.parser]
+  wrapStandAloneImageWithinParagraph = false
+
+[languages]
+  [languages.fr]
+    label = "Français"
+    locale = "fr-FR"
+    weight = 1
+
+    [languages.fr.params]
+      description = "De petites apps pour de grandes aventures"
+
+    [languages.fr.permalinks.page]
+      privacy = "/confidentialite/:slug/"
+
+    [languages.fr.permalinks.section]
+      privacy = "/confidentialite/"
+
+    [[languages.fr.menus.main]]
+      name = "Apps"
+      pageRef = "/apps"
+      weight = 10
+
+    [[languages.fr.menus.main]]
+      name = "Assistance"
+      pageRef = "/support"
+      weight = 20
+
+    [[languages.fr.menus.footer]]
+      name = "Confidentialité"
+      pageRef = "/privacy"
+      weight = 10
+
+    [[languages.fr.menus.footer]]
+      name = "Mentions légales"
+      pageRef = "/legal"
+      weight = 20
+
+  [languages.en]
+    label = "English"
+    locale = "en-GB"
+    weight = 2
+
+    [languages.en.params]
+      description = "Small apps for big adventures"
+
+    [[languages.en.menus.main]]
+      name = "Apps"
+      pageRef = "/apps"
+      weight = 10
+
+    [[languages.en.menus.main]]
+      name = "Support"
+      pageRef = "/support"
+      weight = 20
+
+    [[languages.en.menus.footer]]
+      name = "Privacy"
+      pageRef = "/privacy"
+      weight = 10
+
+    [[languages.en.menus.footer]]
+      name = "Legal notice"
+      pageRef = "/legal"
+      weight = 20
