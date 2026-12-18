@@ -43,7 +43,7 @@ Mallard affiche à quelle vitesse va votre train, quelle distance vous avez parc
 ## Les voies ferrées sur la carte
 
 - Dans 71 pays et territoires, Mallard dessine les voies ferrées sur la carte et maintient votre position sur la voie.
-- Quand la réception est mauvaise, il suit la ligne pour estimer où vous êtes et à quelle vitesse vous allez, et signale une vitesse estimée par un « ~ ».
+- Quand la réception est mauvaise, il suit la ligne pour estimer où vous êtes et à quelle vitesse vous allez, et signale une vitesse estimée par un «  ~  ».
 - Les données viennent d’OpenStreetMap et sont téléchargées pour le pays où vous êtes et ceux dont vous approchez.
 
 ## Enregistrez vos trajets
@@ -52,4 +52,4 @@ Mallard Premium est un achat unique que vous pouvez partager avec votre famille.
 
 ## Privé par conception
 
-Pas de compte, pas de serveur, pas de statistiques d’usage, pas de suivi. Votre position, votre vitesse et vos trajets restent sur vos appareils.
+Pas de compte, pas de serveur, pas de statistiques d’usage, pas de suivi. Votre position, votre vitesse et vos trajets restent sur vos appareils. Lisez la [politique de confidentialité]({{< relref "/privacy/mallard" >}}).

@@ -52,4 +52,4 @@ Mallard Premium is a one-time purchase that you can share with your family. It r
 
 ## Private by design
 
-No account, no server, no analytics, no tracking. Your location, speed and journeys stay on your devices.
+No account, no server, no analytics, no tracking. Your location, speed and journeys stay on your devices. Read the [privacy policy]({{< relref "/privacy/mallard" >}}).
