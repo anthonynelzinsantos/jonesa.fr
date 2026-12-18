@@ -1,0 +1,19 @@
+{{ $img := .img }}
+{{ $fallback := .fallback | default "jpg" }}
+{{ $sizes := .sizes | default "100vw" }}
+{{ $avif := slice }}
+{{ $plain := slice }}
+{{ $last := $img }}
+{{ range .widths }}
+	{{ if le . $img.Width }}
+		{{ $a := $img.Resize (printf "%dx avif" .) }}
+		{{ $p := $img.Resize (printf "%dx %s" . $fallback) }}
+		{{ $avif = $avif | append (printf "%s %dw" $a.RelPermalink .) }}
+		{{ $plain = $plain | append (printf "%s %dw" $p.RelPermalink .) }}
+		{{ $last = $p }}
+	{{ end }}
+{{ end }}
+<picture>
+	<source type="image/avif" srcset="{{ delimit $avif ", " }}" sizes="{{ $sizes }}">
+	<img{{ with .class }} class="{{ . }}"{{ end }} src="{{ $last.RelPermalink }}" srcset="{{ delimit $plain ", " }}" sizes="{{ $sizes }}" alt="{{ .alt }}" width="{{ $last.Width }}" height="{{ $last.Height }}" loading="{{ .loading | default "lazy" }}" decoding="async">
+</picture>
