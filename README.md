@@ -14,6 +14,10 @@ hugo --gc --minify
 - Interface strings live in `i18n/`, never in templates.
 - Anything still to be filled in is marked `TO COMPLETE` or `À COMPLÉTER`; the deploy workflow refuses to publish while any remains.
 
+## Deployment
+
+Pushing to `main` runs `.github/workflows/publish.yml`: build with Hugo, refuse to publish while a placeholder remains, then upload `public/` over FTPS. The repository secrets `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD` and `FTP_REMOTE_DIR` must be set.
+
 ## Licences
 
 - Code: [EUPL 1.2](LICENCE.md).
