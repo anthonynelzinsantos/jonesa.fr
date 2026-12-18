@@ -9,6 +9,7 @@ comingSoon = "Bientôt disponible"
 placeholder = "À COMPLÉTER :"
 lastUpdated = "Dernière mise à jour :"
 notFoundTitle = "Page introuvable"
+notFoundLost = "On dirait que nous avons perdu le nord."
 notFoundText = "Cette page n’existe pas ou a changé d’adresse."
 backHome = "Retour à l’accueil"
 

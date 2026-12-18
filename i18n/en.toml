@@ -9,6 +9,7 @@ comingSoon = "Coming soon"
 placeholder = "TO COMPLETE:"
 lastUpdated = "Last updated:"
 notFoundTitle = "Page not found"
+notFoundLost = "We seem to have lost our bearings."
 notFoundText = "This page does not exist or has moved."
 backHome = "Back to the homepage"
 

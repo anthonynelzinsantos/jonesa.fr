@@ -1,0 +1,31 @@
+<div class="compass" aria-hidden="true">
+	<div class="compass__tilt">
+		{{ range seq 6 }}<span class="compass__layer"></span>{{ end }}
+		<div class="compass__dial">
+			<svg class="compass__face" viewBox="0 0 200 200" focusable="false">
+				<circle class="face__ring" cx="100" cy="100" r="95"/>
+				<circle class="face__inner" cx="100" cy="100" r="64"/>
+				{{ range seq 0 35 }}
+					{{ $angle := mul . 10 }}
+					{{ $class := "tick" }}
+					{{ $length := 7 }}
+					{{ if eq (mod . 9) 0 }}
+						{{ $class = "tick tick--major" }}
+						{{ $length = 18 }}
+					{{ else if eq (mod . 3) 0 }}
+						{{ $class = "tick tick--medium" }}
+						{{ $length = 12 }}
+					{{ end }}
+					<line class="{{ $class }}" x1="100" y1="8" x2="100" y2="{{ add 8 $length }}" transform="rotate({{ $angle }} 100 100)"/>
+				{{ end }}
+				<text class="face__letter face__letter--north" x="100" y="46" text-anchor="middle" dominant-baseline="central">N</text>
+				<text class="face__letter" x="154" y="100" text-anchor="middle" dominant-baseline="central">E</text>
+				<text class="face__letter" x="100" y="154" text-anchor="middle" dominant-baseline="central">S</text>
+				<text class="face__letter" x="46" y="100" text-anchor="middle" dominant-baseline="central">W</text>
+			</svg>
+		</div>
+		<div class="compass__needle compass__needle--shadow"><div class="compass__tremor">{{ partial "compass-needle.html" . }}</div></div>
+		<div class="compass__needle"><div class="compass__tremor">{{ partial "compass-needle.html" . }}</div></div>
+		<span class="compass__glass"></span>
+	</div>
+</div>

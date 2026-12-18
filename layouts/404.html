@@ -1,13 +1,17 @@
 {{ define "title" }}{{ i18n "notFoundTitle" }} — {{ site.Title }}{{ end }}
 
 {{ define "main" }}
-	<div class="wrap page">
-		<header class="page-head">
-			<h1>{{ i18n "notFoundTitle" }}</h1>
-		</header>
-		<div class="prose">
-			<p>{{ i18n "notFoundText" }}</p>
-			<p><a href="{{ "/" | relLangURL }}">{{ i18n "backHome" }}</a></p>
+	<div class="wrap page not-found">
+		<div>
+			<header class="page-head">
+				<h1>{{ i18n "notFoundTitle" }}</h1>
+			</header>
+			<div class="prose">
+				<p class="lead">{{ i18n "notFoundLost" }}</p>
+				<p>{{ i18n "notFoundText" }}</p>
+				<p><a class="button" href="{{ "/" | relLangURL }}">{{ i18n "backHome" }}</a></p>
+			</div>
 		</div>
+		{{ partial "compass.html" . }}
 	</div>
 {{ end }}
