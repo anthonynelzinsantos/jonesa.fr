@@ -1,0 +1,136 @@
+/* ============================================================ Fonts */
+
+@font-face {
+	font-display: swap;
+	font-family: "Sarina";
+	font-style: normal;
+	font-weight: 400;
+	src: url("../fonts/sarina-latin.woff2") format("woff2");
+}
+
+/* ======================================================== Variables */
+
+:root {
+	--hue: 320;
+
+	--color-accent:    lch(46.3% 75.7 22);
+	--color-bg:        lch(97% 4 var(--hue));
+	--color-muted:     lch(40% 14 var(--hue));
+	--color-on-accent: lch(100% 0 0);
+	--color-primary:   lch(33% 70 var(--hue));
+	--color-rule:      lch(87% 7 var(--hue));
+	--color-surface:   lch(99% 2 var(--hue));
+	--color-tint:      lch(92% 12 var(--hue));
+	--color-txt:       lch(11% 18 var(--hue));
+
+	--shadow-card:   0 1px 2px lch(20% 30 var(--hue) / 10%), 0 6px 20px -6px lch(20% 30 var(--hue) / 14%);
+	--shadow-raised: 0 2px 4px lch(20% 30 var(--hue) / 10%), 0 14px 32px -8px lch(20% 30 var(--hue) / 22%);
+
+	--font-display: "Sarina", ui-rounded, system-ui, sans-serif;
+	--font-mono:    ui-monospace, "SF Mono", monospace;
+	--font-sans:    system-ui, -apple-system, sans-serif;
+
+	--size-xs:   clamp(0.6944rem, 0.6856rem + 0.0444vw, 0.72rem);
+	--size-s:    clamp(0.8333rem, 0.8101rem + 0.1159vw, 0.9rem);
+	--size-m:    clamp(1rem, 0.9565rem + 0.2174vw, 1.125rem);
+	--size-l:    clamp(1.2rem, 1.1283rem + 0.3587vw, 1.4062rem);
+	--size-xl:   clamp(1.44rem, 1.3295rem + 0.5527vw, 1.7578rem);
+	--size-2xl:  clamp(1.728rem, 1.5648rem + 0.8161vw, 2.1973rem);
+	--size-3xl:  clamp(2.0736rem, 1.8395rem + 1.1704vw, 2.7466rem);
+	--size-4xl:  clamp(2.4883rem, 2.1597rem + 1.6433vw, 3.4332rem);
+	--size-hero: clamp(3.25rem, 2.2rem + 5vw, 6rem);
+
+	--space-3xs: clamp(0.25rem, 0.2188rem + 0.1563vw, 0.3125rem);
+	--space-2xs: clamp(0.5rem, 0.4688rem + 0.1563vw, 0.5625rem);
+	--space-xs:  clamp(0.75rem, 0.6875rem + 0.3125vw, 0.875rem);
+	--space-s:   clamp(1rem, 0.9375rem + 0.3125vw, 1.125rem);
+	--space-m:   clamp(1.5rem, 1.4063rem + 0.4688vw, 1.6875rem);
+	--space-l:   clamp(2rem, 1.875rem + 0.625vw, 2.25rem);
+	--space-xl:  clamp(3rem, 2.8125rem + 0.9375vw, 3.375rem);
+	--space-2xl: clamp(4rem, 3.75rem + 1.25vw, 4.5rem);
+	--space-3xl: clamp(6rem, 5.625rem + 1.875vw, 6.75rem);
+
+	--gutter:    var(--space-m);
+	--max-width: 72rem;
+	--measure:   65ch;
+
+	--radius-l:   1.5rem;
+	--radius-m:   1rem;
+	--radius-s:   0.5rem;
+	--squircle:   22.37%;
+}
+
+@media (prefers-color-scheme: dark) {
+
+	:root {
+		--color-accent:    lch(62% 64 20);
+		--color-bg:        lch(8% 8 var(--hue));
+		--color-muted:     lch(68% 12 var(--hue));
+		--color-on-accent: lch(8% 8 var(--hue));
+		--color-primary:   lch(72% 55 var(--hue));
+		--color-rule:      lch(25% 10 var(--hue));
+		--color-surface:   lch(13% 10 var(--hue));
+		--color-tint:      lch(20% 22 var(--hue));
+		--color-txt:       lch(93% 4 var(--hue));
+
+		--shadow-card:   0 1px 2px lch(0% 0 0 / 40%), 0 6px 20px -6px lch(0% 0 0 / 50%);
+		--shadow-raised: 0 2px 4px lch(0% 0 0 / 40%), 0 14px 32px -8px lch(0% 0 0 / 65%);
+	}
+
+}
+
+/* ============================================================== Base */
+
+html {
+	color-scheme: light dark;
+	scroll-padding-top: var(--space-l);
+}
+
+body {
+	background: var(--color-bg);
+	color: var(--color-txt);
+	font-family: var(--font-sans);
+	font-size: var(--size-m);
+}
+
+::selection {
+	background: var(--color-primary);
+	color: var(--color-bg);
+}
+
+a {
+	color: var(--color-primary);
+	text-decoration-color: color-mix(in lch, var(--color-primary) 45%, transparent);
+	text-decoration-thickness: 0.08em;
+	text-underline-offset: 0.2em;
+
+	&:hover {
+		text-decoration-color: currentColor;
+	}
+}
+
+:focus-visible {
+	outline: 3px solid var(--color-accent);
+	outline-offset: 3px;
+}
+
+.skip-link {
+	background: var(--color-accent);
+	color: var(--color-on-accent);
+	left: var(--gutter);
+	padding: var(--space-2xs) var(--space-xs);
+	position: fixed;
+	top: -5rem;
+	z-index: 100;
+
+	&:focus {
+		top: var(--space-2xs);
+	}
+}
+
+.wrap {
+	margin-inline: auto;
+	max-width: var(--max-width);
+	padding-inline: var(--gutter);
+	width: 100%;
+}

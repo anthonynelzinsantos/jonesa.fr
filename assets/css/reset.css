@@ -1,0 +1,70 @@
+@layer reset {
+
+	*,
+	*::before,
+	*::after {
+		box-sizing: border-box;
+	}
+
+	* {
+		margin: 0;
+	}
+
+	html {
+		-webkit-text-size-adjust: none;
+		text-size-adjust: none;
+	}
+
+	body {
+		-webkit-font-smoothing: antialiased;
+		line-height: 1.5;
+		min-height: 100dvh;
+	}
+
+	img,
+	picture,
+	svg,
+	video {
+		display: block;
+		height: auto;
+		max-width: 100%;
+	}
+
+	button,
+	input,
+	select,
+	textarea {
+		font: inherit;
+	}
+
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		line-height: 1.15;
+		text-wrap: balance;
+	}
+
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6,
+	p {
+		overflow-wrap: break-word;
+	}
+
+	p,
+	li,
+	dd {
+		text-wrap: pretty;
+	}
+
+	:target {
+		scroll-margin-top: var(--space-l);
+	}
+
+}
