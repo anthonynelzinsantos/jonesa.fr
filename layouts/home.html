@@ -6,9 +6,6 @@
 			<div class="hero__lead">
 				{{ .Content }}
 			</div>
-			{{ with $apps }}
-				<p><a class="button" href="{{ .RelPermalink }}">{{ i18n "seeApps" }}</a></p>
-			{{ end }}
 		</div>
 		{{ partial "route.html" . }}
 	</section>
