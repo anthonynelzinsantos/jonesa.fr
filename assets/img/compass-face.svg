@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+	<g id="compass-dial">
+		<circle cx="100" cy="100" r="98" fill="#fefbff"/>
+	</g>
+	<g id="compass-ring">
+		<circle cx="100" cy="100" r="95" fill="none" stroke="#e1d7e3" stroke-width="2"/>
+	</g>
+	<g id="compass-core">
+		<circle cx="100" cy="100" r="64" fill="#f5e2f7"/>
+	</g>
+	<g id="compass-ticks-minor" stroke="#6b586d" stroke-width="1.5">
+		<line x1="115.98" y1="9.4" x2="114.76" y2="16.29"/>
+		<line x1="131.47" y1="13.55" x2="129.07" y2="20.13"/>
+		<line x1="159.14" y1="29.52" x2="154.64" y2="34.89"/>
+		<line x1="170.48" y1="40.86" x2="165.11" y2="45.36"/>
+		<line x1="186.45" y1="68.53" x2="179.87" y2="70.93"/>
+		<line x1="190.6" y1="84.02" x2="183.71" y2="85.24"/>
+		<line x1="190.6" y1="115.98" x2="183.71" y2="114.76"/>
+		<line x1="186.45" y1="131.47" x2="179.87" y2="129.07"/>
+		<line x1="170.48" y1="159.14" x2="165.11" y2="154.64"/>
+		<line x1="159.14" y1="170.48" x2="154.64" y2="165.11"/>
+		<line x1="131.47" y1="186.45" x2="129.07" y2="179.87"/>
+		<line x1="115.98" y1="190.6" x2="114.76" y2="183.71"/>
+		<line x1="84.02" y1="190.6" x2="85.24" y2="183.71"/>
+		<line x1="68.53" y1="186.45" x2="70.93" y2="179.87"/>
+		<line x1="40.86" y1="170.48" x2="45.36" y2="165.11"/>
+		<line x1="29.52" y1="159.14" x2="34.89" y2="154.64"/>
+		<line x1="13.55" y1="131.47" x2="20.13" y2="129.07"/>
+		<line x1="9.4" y1="115.98" x2="16.29" y2="114.76"/>
+		<line x1="9.4" y1="84.02" x2="16.29" y2="85.24"/>
+		<line x1="13.55" y1="68.53" x2="20.13" y2="70.93"/>
+		<line x1="29.52" y1="40.86" x2="34.89" y2="45.36"/>
+		<line x1="40.86" y1="29.52" x2="45.36" y2="34.89"/>
+		<line x1="68.53" y1="13.55" x2="70.93" y2="20.13"/>
+		<line x1="84.02" y1="9.4" x2="85.24" y2="16.29"/>
+	</g>
+	<g id="compass-ticks-medium" stroke="#6b586d" stroke-width="2">
+		<line x1="146" y1="20.33" x2="140" y2="30.72"/>
+		<line x1="179.67" y1="54" x2="169.28" y2="60"/>
+		<line x1="179.67" y1="146" x2="169.28" y2="140"/>
+		<line x1="146" y1="179.67" x2="140" y2="169.28"/>
+		<line x1="54" y1="179.67" x2="60" y2="169.28"/>
+		<line x1="20.33" y1="146" x2="30.72" y2="140"/>
+		<line x1="20.33" y1="54" x2="30.72" y2="60"/>
+		<line x1="54" y1="20.33" x2="60" y2="30.72"/>
+	</g>
+	<g id="compass-ticks-major" stroke="#2a162e" stroke-width="3">
+		<line x1="100" y1="8" x2="100" y2="26"/>
+		<line x1="192" y1="100" x2="174" y2="100"/>
+		<line x1="100" y1="192" x2="100" y2="174"/>
+		<line x1="8" y1="100" x2="26" y2="100"/>
+	</g>
+	<g id="compass-letters" fill="#2a162e" font-family="system-ui, sans-serif" font-size="24" font-weight="700" text-anchor="middle">
+		<text x="154" y="108.5">E</text>
+		<text x="100" y="162.5">S</text>
+		<text x="46" y="108.5">W</text>
+	</g>
+	<g id="compass-north" fill="#D51044" font-family="system-ui, sans-serif" font-size="24" font-weight="700" text-anchor="middle">
+		<text x="100" y="54.5">N</text>
+	</g>
+</svg>
