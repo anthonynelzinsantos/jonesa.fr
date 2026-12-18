@@ -761,10 +761,18 @@ mark.placeholder {
 	gap: var(--space-xl);
 }
 
+.not-found .compass {
+	order: -1;
+}
+
 @media (min-width: 768px) {
 
 	.not-found {
 		grid-template-columns: minmax(0, 1fr) minmax(0, 24rem);
+	}
+
+	.not-found .compass {
+		order: 0;
 	}
 
 }
