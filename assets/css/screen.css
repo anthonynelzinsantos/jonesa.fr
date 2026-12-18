@@ -89,6 +89,7 @@
 html {
 	color-scheme: light dark;
 	scroll-padding-top: var(--space-l);
+	scrollbar-gutter: stable;
 }
 
 body {
