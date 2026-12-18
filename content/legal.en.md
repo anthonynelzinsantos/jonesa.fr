@@ -28,6 +28,8 @@ The icons, logos, brand assets, screenshots and texts of this website are protec
 
 The source code of the website is published under the EUPL 1.2 licence. The Sarina typeface, designed by Sorkin Type, is used under the SIL Open Font License 1.1.
 
+The contour lines drawn behind the top of each page come from elevation data of the Chartreuse massif. Europe terrain data produced using Copernicus data and information funded by the European Union - EU-DEM layers. SRTM data courtesy of the U.S. Geological Survey.
+
 Apple, iPhone, iPad, Apple Watch, App Store, Mac and TestFlight are trademarks of Apple Inc., registered in the United States and other countries.
 
 ## Personal data

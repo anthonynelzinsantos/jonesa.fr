@@ -28,6 +28,8 @@ Les icônes, logos, éléments de marque, captures d’écran et textes de ce si
 
 Le code source du site est publié sous licence EUPL 1.2. La police Sarina, dessinée par Sorkin Type, est utilisée sous licence SIL Open Font License 1.1.
 
+Les courbes de niveau dessinées en haut de chaque page proviennent de données d’altitude du massif de la Chartreuse. Europe terrain data produced using Copernicus data and information funded by the European Union - EU-DEM layers. SRTM data courtesy of the U.S. Geological Survey.
+
 Apple, iPhone, iPad, Apple Watch, App Store, Mac et TestFlight sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays.
 
 ## Données personnelles
