@@ -166,6 +166,7 @@ a {
 
 .site-nav {
 	margin-inline-start: auto;
+	order: 1;
 
 	ul {
 		display: flex;
@@ -187,6 +188,24 @@ a {
 			border-bottom-color: var(--color-accent);
 		}
 	}
+}
+
+.lang-switch {
+	order: 2;
+}
+
+@media (max-width: 40rem) {
+
+	.lang-switch {
+		margin-inline-start: auto;
+	}
+
+	.site-nav {
+		margin-inline-start: 0;
+		order: 3;
+		width: 100%;
+	}
+
 }
 
 .lang-switch a {
@@ -406,6 +425,10 @@ mark.placeholder {
 
 .status--retired::before {
 	background: var(--color-muted);
+}
+
+.app-group {
+	margin-top: var(--space-l);
 }
 
 .app-group + .app-group {
