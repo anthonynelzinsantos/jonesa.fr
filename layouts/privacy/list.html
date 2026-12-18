@@ -1,0 +1,17 @@
+{{ define "main" }}
+	<div class="wrap page">
+		<header class="page-head">
+			<h1>{{ .Title }}</h1>
+		</header>
+		<div class="prose">
+			{{ with .Params.lead }}<p class="lead">{{ . | markdownify }}</p>{{ end }}
+			{{ range .Pages.ByWeight }}
+				{{ $id := .File.ContentBaseName }}
+				<h2 id="{{ $id }}">{{ .Params.name | default .Title }}</h2>
+				{{ partial "policy-date.html" . }}
+				{{ partial "demote-headings.html" (dict "html" .Content "prefix" $id) }}
+			{{ end }}
+			{{ .Content }}
+		</div>
+	</div>
+{{ end }}

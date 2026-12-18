@@ -1,0 +1,3 @@
+{{ with .Params.updated }}
+	<p class="policy-date">{{ i18n "lastUpdated" }} <time datetime="{{ time.Format "2006-01-02" . }}">{{ time.Format ":date_long" . }}</time></p>
+{{ end }}

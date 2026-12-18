@@ -1,0 +1,15 @@
+{{ define "main" }}
+	<article class="wrap page">
+		<header class="page-head">
+			<h1>{{ .Title }}</h1>
+			{{ partial "policy-date.html" . }}
+		</header>
+		<div class="prose">
+			{{ .Content }}
+			{{ with .Parent }}
+				{{ .Content }}
+				<p><a href="{{ .RelPermalink }}">{{ i18n "privacyAllPolicies" }}</a></p>
+			{{ end }}
+		</div>
+	</article>
+{{ end }}
