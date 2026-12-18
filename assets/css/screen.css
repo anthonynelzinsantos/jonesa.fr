@@ -752,3 +752,277 @@ mark.placeholder {
 .support-card__action {
 	margin-top: var(--space-s);
 }
+
+/* ============================================================== 404 */
+
+.not-found {
+	align-items: center;
+	display: grid;
+	gap: var(--space-xl);
+}
+
+@media (min-width: 768px) {
+
+	.not-found {
+		grid-template-columns: minmax(0, 1fr) minmax(0, 24rem);
+	}
+
+}
+
+.compass {
+	--compass-needle: 133deg;
+
+	aspect-ratio: 1 / 0.78;
+	margin-inline: auto;
+	overflow: clip;
+	perspective: 1100px;
+	position: relative;
+	width: min(100%, 24rem);
+
+	&::after {
+		background: radial-gradient(closest-side, lch(0% 0 0 / 30%), transparent);
+		bottom: 2%;
+		content: "";
+		height: 14%;
+		left: 8%;
+		position: absolute;
+		right: 8%;
+		z-index: -1;
+	}
+}
+
+.compass__tilt {
+	aspect-ratio: 1;
+	left: 4%;
+	position: absolute;
+	top: 50%;
+	transform: rotateX(56deg) rotateZ(-28deg);
+	transform-style: preserve-3d;
+	translate: 0 -50%;
+	width: 92%;
+}
+
+.compass__layer {
+	background: color-mix(in lch, var(--color-primary), black 40%);
+	border-radius: 50%;
+	inset: 0;
+	position: absolute;
+
+	&:nth-child(1) {
+		transform: translateZ(-15px);
+	}
+
+	&:nth-child(2) {
+		transform: translateZ(-12px);
+	}
+
+	&:nth-child(3) {
+		transform: translateZ(-9px);
+	}
+
+	&:nth-child(4) {
+		transform: translateZ(-6px);
+	}
+
+	&:nth-child(5) {
+		transform: translateZ(-3px);
+	}
+
+	&:nth-child(6) {
+		background: var(--color-primary);
+		transform: translateZ(0);
+	}
+}
+
+.compass__dial {
+	background: var(--color-surface);
+	border-radius: 50%;
+	box-shadow: inset 0 0 0 3px color-mix(in lch, var(--color-primary), black 30%);
+	inset: 5%;
+	position: absolute;
+	transform: translateZ(2px);
+}
+
+.compass__face {
+	height: 100%;
+	width: 100%;
+}
+
+.face__ring {
+	fill: none;
+	stroke: var(--color-rule);
+	stroke-width: 2;
+}
+
+.face__inner {
+	fill: var(--color-tint);
+	stroke: none;
+}
+
+.tick {
+	stroke: var(--color-muted);
+	stroke-width: 1.5;
+}
+
+.tick--medium {
+	stroke-width: 2;
+}
+
+.tick--major {
+	stroke: var(--color-txt);
+	stroke-width: 3;
+}
+
+.face__letter {
+	fill: var(--color-txt);
+	font-family: var(--font-sans);
+	font-size: 24px;
+	font-weight: 700;
+}
+
+.face__letter--north {
+	fill: var(--color-accent);
+}
+
+.compass__needle {
+	--z: 10px;
+
+	inset: 5%;
+	position: absolute;
+	transform: translateZ(var(--z)) rotate(var(--compass-needle));
+}
+
+.compass__needle--shadow {
+	--z: 3px;
+
+	translate: 6px 8px;
+
+	.needle__n,
+	.needle__s,
+	.needle__pin {
+		fill: lch(0% 0 0 / 24%);
+		stroke: none;
+	}
+}
+
+.compass__tremor,
+.compass__art {
+	height: 100%;
+	width: 100%;
+}
+
+.needle__n {
+	fill: var(--color-accent);
+}
+
+.needle__s {
+	fill: var(--color-muted);
+}
+
+.needle__pin {
+	fill: var(--color-surface);
+	stroke: var(--color-txt);
+	stroke-width: 3;
+}
+
+.compass__glass {
+	background: radial-gradient(circle at 30% 22%, lch(100% 0 0 / 42%), transparent 42%);
+	border-radius: 50%;
+	inset: 5%;
+	pointer-events: none;
+	position: absolute;
+	transform: translateZ(16px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+
+	.compass__tilt {
+		animation: tumble 9s ease-in-out infinite;
+	}
+
+	.compass__needle {
+		animation: wander 11s cubic-bezier(0.34, 1.56, 0.64, 1) infinite;
+	}
+
+	.compass__tremor {
+		animation: tremble 0.45s ease-in-out infinite alternate;
+	}
+
+	@keyframes tumble {
+
+		0%,
+		100% {
+			transform: rotateX(56deg) rotateY(-4deg) rotateZ(-28deg);
+		}
+
+		25% {
+			transform: rotateX(62deg) rotateY(6deg) rotateZ(-20deg);
+		}
+
+		50% {
+			transform: rotateX(52deg) rotateY(-2deg) rotateZ(-34deg);
+		}
+
+		75% {
+			transform: rotateX(60deg) rotateY(5deg) rotateZ(-24deg);
+		}
+
+	}
+
+	@keyframes wander {
+
+		0% {
+			transform: translateZ(var(--z)) rotate(133deg);
+		}
+
+		12% {
+			transform: translateZ(var(--z)) rotate(320deg);
+		}
+
+		20% {
+			transform: translateZ(var(--z)) rotate(250deg);
+		}
+
+		34% {
+			transform: translateZ(var(--z)) rotate(260deg);
+		}
+
+		46% {
+			transform: translateZ(var(--z)) rotate(60deg);
+		}
+
+		54% {
+			transform: translateZ(var(--z)) rotate(120deg);
+		}
+
+		64% {
+			transform: translateZ(var(--z)) rotate(120deg);
+		}
+
+		76% {
+			transform: translateZ(var(--z)) rotate(400deg);
+		}
+
+		84% {
+			transform: translateZ(var(--z)) rotate(350deg);
+		}
+
+		100% {
+			transform: translateZ(var(--z)) rotate(493deg);
+		}
+
+	}
+
+	@keyframes tremble {
+
+		from {
+			transform: rotate(-3deg);
+		}
+
+		to {
+			transform: rotate(3deg);
+		}
+
+	}
+
+}
