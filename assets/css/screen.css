@@ -8,6 +8,30 @@
 	src: url("../fonts/sarina-latin.woff2") format("woff2");
 }
 
+@font-face {
+	font-display: swap;
+	font-family: "Barlow";
+	font-style: normal;
+	font-weight: 400;
+	src: url("../fonts/barlow-400-latin.woff2") format("woff2");
+}
+
+@font-face {
+	font-display: swap;
+	font-family: "Barlow";
+	font-style: normal;
+	font-weight: 600;
+	src: url("../fonts/barlow-600-latin.woff2") format("woff2");
+}
+
+@font-face {
+	font-display: swap;
+	font-family: "Barlow";
+	font-style: normal;
+	font-weight: 700;
+	src: url("../fonts/barlow-700-latin.woff2") format("woff2");
+}
+
 /* ======================================================== Variables */
 
 :root {

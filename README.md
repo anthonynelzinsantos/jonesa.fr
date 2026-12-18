@@ -23,3 +23,4 @@ Pushing to `main` runs `.github/workflows/publish.yml`: build with Hugo, refuse 
 - Code: [EUPL 1.2](LICENCE.md).
 - Icons, screenshots, logos, brand assets and written copy: © Joñesa, all rights reserved.
 - Sarina (`static/fonts/`): SIL Open Font License 1.1, see `static/fonts/OFL.txt`.
+- Barlow (`static/fonts/`): SIL Open Font License 1.1, see `static/fonts/OFL-Barlow.txt`.
