@@ -1,0 +1,25 @@
+{{ $lang := cond (eq site.Language.Lang "fr") "fr-fr" "en-us" }}
+{{ with .Params.stores }}
+	<ul class="store-links" aria-label="{{ i18n "getTheApp" }}">
+		{{ range . }}
+			{{ $label := i18n (printf "store_%s" .type) }}
+			<li>
+				{{ if in (slice "app-store" "mac-app-store") .type }}
+					{{ $badge := partial "store-badge.html" (dict "type" .type "lang" $lang "label" $label) }}
+					{{ with .url }}
+						<a class="store-link" href="{{ . }}">{{ $badge }}</a>
+					{{ else }}
+						{{ $badge }}
+						<mark class="placeholder">[{{ i18n "placeholder" }} URL]</mark>
+					{{ end }}
+				{{ else }}
+					{{ with .url }}
+						<a class="button" href="{{ . }}">{{ $label }}</a>
+					{{ else }}
+						<mark class="placeholder">[{{ i18n "placeholder" }} {{ $label }} URL]</mark>
+					{{ end }}
+				{{ end }}
+			</li>
+		{{ end }}
+	</ul>
+{{ end }}

@@ -1,0 +1,7 @@
+{{ with .Params.platforms }}
+	<ul class="tags" aria-label="{{ i18n "platforms" }}">
+		{{ range . }}
+			<li>{{ i18n (printf "platform_%s" .) }}</li>
+		{{ end }}
+	</ul>
+{{ end }}

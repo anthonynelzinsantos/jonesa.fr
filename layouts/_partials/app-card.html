@@ -1,0 +1,17 @@
+{{ $page := .page }}
+{{ $icon := $page.Resources.GetMatch "icon.*" }}
+<article class="app-card">
+	{{ with $icon }}
+		{{ partial "picture.html" (dict "img" . "alt" "" "widths" (slice 96 192) "sizes" "4.5rem" "fallback" "png" "class" "app-icon") }}
+	{{ end }}
+	<div class="app-card__body">
+		{{ if eq .level 3 }}
+			<h3 class="app-card__name"><a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a></h3>
+		{{ else }}
+			<h2 class="app-card__name"><a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a></h2>
+		{{ end }}
+		<p class="app-card__tagline">{{ $page.Params.tagline }}</p>
+		{{ partial "status.html" $page }}
+		{{ partial "platforms.html" $page }}
+	</div>
+</article>

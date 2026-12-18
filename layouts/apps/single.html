@@ -1,0 +1,74 @@
+{{ define "main" }}
+	{{ $id := .File.ContentBaseName }}
+	{{ $icon := .Resources.GetMatch "icon.*" }}
+	{{ $shots := .Resources.Match "screenshot-*" }}
+	<article class="app">
+		<header class="wrap app-head">
+			{{ with $icon }}
+				{{ partial "picture.html" (dict "img" . "alt" "" "widths" (slice 144 288 432) "sizes" "clamp(6rem, 5rem + 6vw, 9rem)" "fallback" "png" "class" "app-icon" "loading" "eager") }}
+			{{ end }}
+			<div class="app-head__text">
+				<h1>{{ .Title }}</h1>
+				<p class="app-head__tagline">{{ .Params.tagline }}</p>
+				<div class="app-head__meta">
+					{{ partial "status.html" . }}
+					{{ partial "platforms.html" . }}
+				</div>
+				{{ partial "store-links.html" . }}
+				{{ if and (not .Params.stores) (eq .Params.status "in-development") }}
+					<p class="app-head__soon">{{ i18n "comingSoon" }}</p>
+				{{ end }}
+			</div>
+		</header>
+
+		{{ with $shots }}
+			<section aria-labelledby="screenshots-title">
+				<h2 id="screenshots-title" class="visually-hidden">{{ i18n "screenshots" }}</h2>
+				<div class="screenshots" tabindex="0">
+					<ul>
+						{{ range . }}
+							<li>
+								<figure>
+									{{ partial "picture.html" (dict "img" . "alt" (.Params.alt | default "") "widths" (slice 240 480 720) "sizes" "15rem") }}
+									{{ with .Params.caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+								</figure>
+							</li>
+						{{ end }}
+					</ul>
+				</div>
+			</section>
+		{{ end }}
+
+		<div class="wrap app-body">
+			<div class="prose">
+				{{ .Content }}
+			</div>
+			<aside class="app-facts" aria-labelledby="facts-title">
+				<h2 id="facts-title">{{ i18n "appDetails" }}</h2>
+				<dl>
+					{{ with .Params.status }}<div><dt>{{ i18n "status" }}</dt><dd>{{ i18n (printf "status_%s" .) }}</dd></div>{{ end }}
+					{{ with .Params.platforms }}
+						{{ $names := slice }}
+						{{ range . }}{{ $names = $names | append (i18n (printf "platform_%s" .)) }}{{ end }}
+						<div><dt>{{ i18n "platforms" }}</dt><dd>{{ delimit $names ", " (i18n "listLast") }}</dd></div>
+					{{ end }}
+					{{ with .Params.requires }}<div><dt>{{ i18n "requires" }}</dt><dd>{{ . }}</dd></div>{{ end }}
+					{{ with .Params.price }}<div><dt>{{ i18n "price" }}</dt><dd>{{ . }}</dd></div>{{ end }}
+					{{ with .Params.languages }}
+						{{ $names := slice }}
+						{{ range . }}{{ $names = $names | append (i18n (printf "language_%s" .)) }}{{ end }}
+						<div><dt>{{ i18n "languages" }}</dt><dd>{{ delimit $names ", " (i18n "listLast") }}</dd></div>
+					{{ end }}
+				</dl>
+				<ul class="app-links">
+					{{ $support := .Params.support }}
+					{{ if not $support }}{{ with site.GetPage "/support" }}{{ $support = printf "%s#%s" .RelPermalink $id }}{{ end }}{{ end }}
+					{{ with $support }}<li><a href="{{ . }}">{{ i18n "support" }}</a></li>{{ end }}
+					{{ if .Params.privacy }}
+						{{ with site.GetPage (printf "/privacy/%s" $id) }}<li><a href="{{ .RelPermalink }}">{{ i18n "privacyPolicy" }}</a></li>{{ end }}
+					{{ end }}
+				</ul>
+			</aside>
+		</div>
+	</article>
+{{ end }}
