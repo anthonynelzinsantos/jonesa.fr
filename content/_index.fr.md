@@ -2,4 +2,4 @@
 title: "Joñesa"
 ---
 
-Joñesa conçoit de petites apps pour les gens qui aiment voyager, surtout à pied, à vélo ou en train. Chacune repose sur une seule idée et se pense en mouvement. La première est Mallard, un compteur de vitesse pour les trains.
+Joñesa conçoit de petites apps pour les gens qui pensent que le voyage compte plus que la destination<!--voyager en prenant leur temps-->. Chacune repose sur une seule idée et se pense en mouvement. La première est Mallard, le meilleur compagnon pour les voyages en train.
