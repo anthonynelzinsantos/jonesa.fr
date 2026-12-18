@@ -16,17 +16,40 @@ stores:
 support: ""
 privacy: true
 resources:
-  - src: "screenshot-1.png"
+  - src: "screenshot-iphone-1.png"
     params:
-      alt: "[À COMPLÉTER : décrire la capture 1]"
+      platform: iphone
+      alt: "[À COMPLÉTER : décrire la capture iPhone 1]"
       caption: ""
-  - src: "screenshot-2.png"
+  - src: "screenshot-iphone-2.png"
     params:
-      alt: "[À COMPLÉTER : décrire la capture 2]"
+      platform: iphone
+      alt: "[À COMPLÉTER : décrire la capture iPhone 2]"
       caption: ""
-  - src: "screenshot-3.png"
+  - src: "screenshot-iphone-3.png"
     params:
-      alt: "[À COMPLÉTER : décrire la capture 3]"
+      platform: iphone
+      alt: "[À COMPLÉTER : décrire la capture iPhone 3]"
+      caption: ""
+  - src: "screenshot-ipad-1.png"
+    params:
+      platform: ipad
+      alt: "[À COMPLÉTER : décrire la capture iPad 1]"
+      caption: ""
+  - src: "screenshot-ipad-2.png"
+    params:
+      platform: ipad
+      alt: "[À COMPLÉTER : décrire la capture iPad 2]"
+      caption: ""
+  - src: "screenshot-apple-watch-1.png"
+    params:
+      platform: apple-watch
+      alt: "[À COMPLÉTER : décrire la capture Apple Watch 1]"
+      caption: ""
+  - src: "screenshot-apple-watch-2.png"
+    params:
+      platform: apple-watch
+      alt: "[À COMPLÉTER : décrire la capture Apple Watch 2]"
       caption: ""
 ---
 
