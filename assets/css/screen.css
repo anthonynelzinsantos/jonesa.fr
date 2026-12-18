@@ -851,44 +851,52 @@ mark.placeholder {
 	transform: translateZ(2px);
 }
 
-.compass__face {
+.compass__dial svg {
 	height: 100%;
 	width: 100%;
 }
 
-.face__ring {
+#compass-dial circle {
+	fill: var(--color-surface);
+}
+
+#compass-ring circle {
 	fill: none;
 	stroke: var(--color-rule);
 	stroke-width: 2;
 }
 
-.face__inner {
+#compass-core circle {
 	fill: var(--color-tint);
-	stroke: none;
 }
 
-.tick {
+#compass-ticks-minor line {
 	stroke: var(--color-muted);
 	stroke-width: 1.5;
 }
 
-.tick--medium {
+#compass-ticks-medium line {
+	stroke: var(--color-muted);
 	stroke-width: 2;
 }
 
-.tick--major {
+#compass-ticks-major line {
 	stroke: var(--color-txt);
 	stroke-width: 3;
 }
 
-.face__letter {
-	fill: var(--color-txt);
+#compass-letters text,
+#compass-north text {
 	font-family: var(--font-sans);
 	font-size: 24px;
 	font-weight: 700;
 }
 
-.face__letter--north {
+#compass-letters text {
+	fill: var(--color-txt);
+}
+
+#compass-north text {
 	fill: var(--color-accent);
 }
 
