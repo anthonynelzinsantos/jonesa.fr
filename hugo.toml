@@ -8,6 +8,7 @@ timeZone = "Europe/Paris"
 
 [params]
   author = "Anthony Nelzin-Santos"
+  authorURL = "https://anthonynelzinsantos.com/"
   contactEmail = "contact@jonesa.fr"
   images = ["og.png"]
   themeColor = "#D51044"

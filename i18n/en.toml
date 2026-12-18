@@ -58,6 +58,7 @@ mailBody = "Hello,\n\nApp: %s\nApp version: \nDevice and system version: \n\nWha
 mailSubjectGeneral = "[Joñesa] Enquiry"
 mailBodyGeneral = "Hello,\n\n"
 copyright = "© %d Joñesa"
+copyrightBy = "by %s"
 appDetails = "Details"
 listLast = ", and "
 kind_app = "Apps"

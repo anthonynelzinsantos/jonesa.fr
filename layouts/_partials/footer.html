@@ -7,6 +7,7 @@
 				{{ end }}
 			</ul>
 		</nav>
-		<p>{{ printf (i18n "copyright") now.Year }}</p>
+		{{ $author := printf "<a href=\"%s\">%s</a>" site.Params.authorURL site.Params.author }}
+		<p>{{ printf (i18n "copyright") now.Year }} {{ printf (i18n "copyrightBy") $author | safeHTML }}</p>
 	</div>
 </footer>
