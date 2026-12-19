@@ -1090,48 +1090,33 @@ mark.placeholder {
 	width: 100%;
 }
 
-#compass-dial circle {
+#compass-dial {
 	fill: var(--color-surface);
 }
 
-#compass-ring circle {
-	fill: none;
+#compass-ring {
 	stroke: var(--color-rule);
-	stroke-width: 2;
 }
 
-#compass-core circle {
+#compass-core {
 	fill: var(--color-tint);
 }
 
-#compass-ticks-minor line {
-	stroke: var(--color-muted);
-	stroke-width: 1.5;
-}
-
-#compass-ticks-medium line {
-	stroke: var(--color-muted);
-	stroke-width: 2;
-}
-
-#compass-ticks-major line {
-	stroke: var(--color-txt);
-	stroke-width: 3;
-}
-
-#compass-letters text,
-#compass-north text {
-	font-family: var(--font-sans);
-	font-size: 24px;
-	font-weight: 700;
-}
-
-#compass-letters text {
+#compass-letters {
 	fill: var(--color-txt);
 }
 
-#compass-north text {
+#compass-north {
 	fill: var(--color-accent);
+}
+
+@media (prefers-color-scheme: dark) {
+
+	#compass-ticks-minor,
+	#compass-ticks-medium {
+		stroke: var(--color-muted);
+	}
+
 }
 
 .compass__needle {
