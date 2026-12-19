@@ -4,8 +4,8 @@
 	"description": "Small apps for big adventures",
 	"start_url": "/",
 	"display": "browser",
-	"background_color": "#D51044",
-	"theme_color": "#D51044",
+	"background_color": "#C9004D",
+	"theme_color": "#C9004D",
 	"icons": [
 		{
 			"src": "/web-app-manifest-192x192.png",

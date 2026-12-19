@@ -37,7 +37,7 @@
 :root {
 	--hue: 320;
 
-	--color-accent:    lch(46.3% 75.7 22);
+	--color-accent:    lch(40% 80 10);
 	--color-bg:        lch(97% 4 var(--hue));
 	--color-muted:     lch(40% 14 var(--hue));
 	--color-on-accent: lch(100% 0 0);
@@ -90,7 +90,7 @@
 @media (prefers-color-scheme: dark) {
 
 	:root {
-		--color-accent:    lch(62% 64 20);
+		--color-accent:    lch(62% 64 8);
 		--color-bg:        lch(8% 8 var(--hue));
 		--color-muted:     lch(68% 12 var(--hue));
 		--color-on-accent: lch(8% 8 var(--hue));

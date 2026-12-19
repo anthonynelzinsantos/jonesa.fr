@@ -55,7 +55,7 @@
 		<text x="100" y="162.5">S</text>
 		<text x="46" y="108.5">W</text>
 	</g>
-	<g id="compass-north" fill="#D51044" font-family="system-ui, sans-serif" font-size="24" font-weight="700" text-anchor="middle">
+	<g id="compass-north" fill="#C9004D" font-family="system-ui, sans-serif" font-size="24" font-weight="700" text-anchor="middle">
 		<text x="100" y="54.5">N</text>
 	</g>
 </svg>

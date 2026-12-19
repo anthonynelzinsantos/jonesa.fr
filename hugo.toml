@@ -11,7 +11,7 @@ timeZone = "Europe/Paris"
   authorURL = "https://anthonynelzinsantos.com/"
   contactEmail = "contact@a17s.fr"
   images = ["og.png"]
-  themeColor = "#D51044"
+  themeColor = "#C9004D"
 
 [imaging]
   quality = 90
