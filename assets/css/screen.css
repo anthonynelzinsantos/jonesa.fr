@@ -861,7 +861,7 @@ mark.placeholder {
 	font-family: var(--font-display);
 	font-size: var(--size-hero);
 	font-weight: 400;
-	max-width: 14ch;
+	text-wrap: balance;
 }
 
 .hero__lead {
