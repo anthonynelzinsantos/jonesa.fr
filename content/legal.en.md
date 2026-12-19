@@ -10,7 +10,7 @@ slug: "legal-notice"
 The jonesa.fr website is published on a non-professional basis by Anthony Nelzin-Santos, an individual.
 
 - Director of publication: Anthony Nelzin-Santos
-- Contact: [contact@jonesa.fr](mailto:contact@jonesa.fr)
+- Contact: [contact@a17s.fr](mailto:contact@a17s.fr)
 
 In accordance with article 6, III, 2° of the French law no. 2004-575 of 21 June 2004 on confidence in the digital economy, the publisher’s address is not made public. It is held by the host, who may disclose it to the judicial authorities.
 

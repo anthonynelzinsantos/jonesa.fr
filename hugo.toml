@@ -1,5 +1,5 @@
 baseURL = "https://jonesa.fr/"
-title = "Joñesa"
+title = "A17S"
 defaultContentLanguage = "fr"
 defaultContentLanguageInSubdir = false
 enableRobotsTXT = true
@@ -9,9 +9,9 @@ timeZone = "Europe/Paris"
 [params]
   author = "Anthony Nelzin-Santos"
   authorURL = "https://anthonynelzinsantos.com/"
-  contactEmail = "contact@jonesa.fr"
+  contactEmail = "contact@a17s.fr"
   images = ["og.png"]
-  themeColor = "#D51044"
+  themeColor = "#C9004D"
 
 [imaging]
   quality = 90

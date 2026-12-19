@@ -19,4 +19,4 @@ Le site est hébergé par Infomaniak (voir les [mentions légales]({{< relref "/
 
 ## E-mail
 
-Si vous écrivez à [contact@jonesa.fr](mailto:contact@jonesa.fr), votre message et votre adresse e-mail servent uniquement à vous répondre. {{< placeholder "la durée de conservation de ces messages" >}}
+Si vous écrivez à [contact@a17s.fr](mailto:contact@a17s.fr), votre message et votre adresse e-mail servent uniquement à vous répondre. {{< placeholder "la durée de conservation de ces messages" >}}
