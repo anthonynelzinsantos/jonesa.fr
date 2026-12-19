@@ -1,7 +1,7 @@
 ---
 title: "Privacy policy"
-description: "What happens to your data on the Joñesa website and in its apps."
-lead: "This page explains what happens to your data when you visit jonesa.fr or use an app published under the Joñesa name. It has one section for this website and one for each app. Where the section of an app differs from the general information at the end, the section of the app applies."
+description: "What happens to your data on the A17S website and in its apps."
+lead: "This page explains what happens to your data when you visit jonesa.fr or use an app published under the A17S name. It has one section for this website and one for each app. Where the section of an app differs from the general information at the end, the section of the app applies."
 ---
 
 ## General information

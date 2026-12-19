@@ -1,6 +1,6 @@
 # jonesa.fr
 
-Source of [jonesa.fr](https://jonesa.fr), the website of Joñesa: small apps for big adventures. Built with [Hugo](https://gohugo.io) (extended, 0.146 or later), plain CSS and no JavaScript of its own.
+Source of [jonesa.fr](https://jonesa.fr), the website of A17S: small apps for big adventures. Built with [Hugo](https://gohugo.io) (extended, 0.146 or later), plain CSS and no JavaScript of its own.
 
 ```bash
 hugo server
@@ -21,6 +21,6 @@ Pushing to `main` runs `.github/workflows/publish.yml`: build with Hugo, refuse 
 ## Licences
 
 - Code: [EUPL 1.2](LICENCE.md).
-- Icons, screenshots, logos, brand assets and written copy: © Joñesa, all rights reserved.
+- Icons, screenshots, logos, brand assets and written copy: © A17S, all rights reserved.
 - Sarina (`static/fonts/`): SIL Open Font License 1.1, see `static/fonts/OFL.txt`.
 - Barlow (`static/fonts/`): SIL Open Font License 1.1, see `static/fonts/OFL-Barlow.txt`.

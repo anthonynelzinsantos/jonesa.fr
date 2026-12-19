@@ -1,6 +1,6 @@
 ---
 title: "Assistance"
-description: "Comment obtenir de l’aide pour une app Joñesa."
+description: "Comment obtenir de l’aide pour une app A17S."
 translationKey: "support"
 slug: "assistance"
 type: "support"

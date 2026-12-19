@@ -1,7 +1,7 @@
 ---
 title: "Politique de confidentialité"
-description: "Ce qu’il advient de vos données sur le site de Joñesa et dans ses apps."
-lead: "Cette page explique ce qu’il advient de vos données quand vous visitez jonesa.fr ou utilisez une app publiée sous le nom Joñesa. Elle comporte une section pour ce site et une section par app. Quand la section d’une app diffère des informations générales qui figurent à la fin, la section de l’app s’applique."
+description: "Ce qu’il advient de vos données sur le site d’A17S et dans ses apps."
+lead: "Cette page explique ce qu’il advient de vos données quand vous visitez jonesa.fr ou utilisez une app publiée sous le nom A17S. Elle comporte une section pour ce site et une section par app. Quand la section d’une app diffère des informations générales qui figurent à la fin, la section de l’app s’applique."
 ---
 
 ## Informations générales

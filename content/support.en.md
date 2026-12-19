@@ -1,6 +1,6 @@
 ---
 title: "Support"
-description: "How to get help with a Joñesa app."
+description: "How to get help with an A17S app."
 translationKey: "support"
 slug: "support"
 type: "support"
