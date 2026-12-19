@@ -209,9 +209,17 @@ a {
 }
 
 .logo {
-	aspect-ratio: 2073 / 537;
-	height: 2.5rem;
+	aspect-ratio: 1;
+	height: 3rem;
 	width: auto;
+}
+
+.logo__disc {
+	fill: var(--color-accent);
+}
+
+.logo__ink {
+	fill: var(--color-on-accent);
 }
 
 .site-nav {
