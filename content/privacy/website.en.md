@@ -18,4 +18,4 @@ The website is hosted by Infomaniak (see the [legal notice]({{< relref "/legal" 
 
 ## E-mail
 
-If you write to [contact@jonesa.fr](mailto:contact@jonesa.fr), your message and your e-mail address are used only to answer you. {{< placeholder "how long such messages are kept" >}}
+If you write to [contact@a17s.fr](mailto:contact@a17s.fr), your message and your e-mail address are used only to answer you. {{< placeholder "how long such messages are kept" >}}

@@ -10,7 +10,7 @@ slug: "mentions-legales"
 Le site jonesa.fr est édité à titre non professionnel par Anthony Nelzin-Santos, personne physique.
 
 - Directeur de la publication : Anthony Nelzin-Santos
-- Contact : [contact@jonesa.fr](mailto:contact@jonesa.fr)
+- Contact : [contact@a17s.fr](mailto:contact@a17s.fr)
 
 Conformément à l’article 6, III, 2° de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l’économie numérique, l’adresse de l’éditeur n’est pas rendue publique. Elle est détenue par l’hébergeur, qui peut la communiquer à l’autorité judiciaire.
 
