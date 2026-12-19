@@ -1,9 +1,9 @@
 ---
 title: "Apps"
-description: "De petites apps pour les gens qui aiment voyager, surtout à pied, à vélo ou en train."
+description: "Des apps pour les gens qui pensent que le voyage compte plus que la destination."
 cascade:
   build:
     publishResources: false
 ---
 
-De petites apps pour les gens qui aiment voyager, surtout à pied, à vélo ou en train.
+Des apps pour les gens qui pensent que le voyage compte plus que la destination.

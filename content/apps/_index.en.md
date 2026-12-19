@@ -1,9 +1,9 @@
 ---
 title: "Apps"
-description: "Small apps for people who like to travel, mostly on foot, by bike, or by train."
+description: "Apps for people who think that the journey matters more than the destination."
 cascade:
   build:
     publishResources: false
 ---
 
-Small apps for people who like to travel, mostly on foot, by bike, or by train.
+Apps for people who think that the journey matters more than the destination.
