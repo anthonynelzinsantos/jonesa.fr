@@ -210,6 +210,7 @@ a {
 
 .logo {
 	aspect-ratio: 1;
+	border-radius: 50%;
 	height: 3rem;
 	width: auto;
 }
@@ -220,6 +221,24 @@ a {
 
 .logo__ink {
 	fill: var(--color-on-accent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+
+	.logo {
+		transition: box-shadow 0.2s ease, transform 0.2s ease;
+	}
+
+	.site-header__logo:is(:hover, :focus-visible) .logo {
+		box-shadow: var(--shadow-raised);
+		transform: translateY(-2px) scale(1.06);
+	}
+
+	.site-header__logo:active .logo {
+		box-shadow: var(--shadow-card);
+		transform: none;
+	}
+
 }
 
 .site-nav {
